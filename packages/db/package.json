@@ -28,14 +28,14 @@
   "devDependencies": {
     "@creatoros/config": "workspace:*",
     "@testcontainers/postgresql": "12.2.2",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/pg": "8.23.1",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "drizzle-kit": "0.31.11",
     "eslint": "9.39.5",
     "testcontainers": "12.2.2",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "@creatoros/contracts": "workspace:*",
